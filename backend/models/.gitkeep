@@ -1,0 +1,4 @@
+# Place exported PyTorch checkpoints here:
+# - hybrid_cnn_mamba_checkpoint.pth
+# - cnn_resnet18_checkpoint.pth
+# - mamba_checkpoint.pth
