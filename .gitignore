@@ -17,10 +17,7 @@ frontend/.next/
 frontend/out/
 npm-debug.log*
 
-# Model Weights & Large Archives (deploy separately to backend/models/)
-backend/models/*.pth
-backend/models/*.pt
-backend/models/*.onnx
+# Model Weights (keep .pth checkpoints tracked; ignore large archives)
 backend/models/*.zip
 
 # OS & Logs
